@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="577" height="666" viewBox="0 0 577 666">
+<rect width="577" height="666" rx="8" fill="#1e1e1e"/>
+<rect width="577" height="28" rx="8" fill="#373737"/><rect y="20" width="577" height="8" fill="#373737"/>
+<circle cx="18" cy="14" r="6" fill="#ff5f56"/><circle cx="38" cy="14" r="6" fill="#ffbd2e"/><circle cx="58" cy="14" r="6" fill="#27c93f"/>
+<text x="288" y="19" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8">Terminal — src</text>
+<g font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" xml:space="preserve">
+<text x="20" y="52" fill="#78dc78">$ javac *.java &amp;&amp; java Main</text>
+<text x="20" y="74" fill="#64b4ff">----------------------------</text>
+<text x="20" y="96" fill="#ffbd6e">Car Toyota Camry engine started (Petrol)</text>
+<text x="20" y="118" fill="#e6e6e6">Brand: Toyota Camry, Year: 2020</text>
+<text x="20" y="140" fill="#e6e6e6">Doors: 4, Fuel: Petrol</text>
+<text x="20" y="162" fill="#ff8c78">Car Toyota Camry engine stopped</text>
+<text x="20" y="184" fill="#64b4ff">----------------------------</text>
+<text x="20" y="206" fill="#ffbd6e">Electric car Tesla Model 3 motor turned on silently</text>
+<text x="20" y="228" fill="#e6e6e6">Brand: Tesla Model 3, Year: 2023</text>
+<text x="20" y="250" fill="#e6e6e6">Doors: 4, Fuel: Electric</text>
+<text x="20" y="272" fill="#e6e6e6">Battery: 75 kWh</text>
+<text x="20" y="294" fill="#ff8c78">Electric car Tesla Model 3 motor turned off</text>
+<text x="20" y="316" fill="#64b4ff">----------------------------</text>
+<text x="20" y="338" fill="#ffbd6e">Motorcycle Yamaha engine started</text>
+<text x="20" y="360" fill="#e6e6e6">Brand: Yamaha, Year: 2019</text>
+<text x="20" y="382" fill="#e6e6e6">Sidecar: no</text>
+<text x="20" y="404" fill="#ff8c78">Motorcycle Yamaha engine stopped</text>
+<text x="20" y="426" fill="#64b4ff">----------------------------</text>
+<text x="20" y="448" fill="#ffbd6e">Truck Volvo FH diesel engine started</text>
+<text x="20" y="470" fill="#e6e6e6">Brand: Volvo FH, Year: 2018</text>
+<text x="20" y="492" fill="#e6e6e6">Capacity: 20.5 tons, Axles: 3</text>
+<text x="20" y="514" fill="#ff8c78">Truck Volvo FH engine stopped</text>
+<text x="20" y="558" fill="#64b4ff">===== Drivers =====</text>
+<text x="20" y="580" fill="#e6e6e6">Toyota Camry -&gt; Driver: Yerlan, License: KZ-102345, Vehicles: 2</text>
+<text x="20" y="602" fill="#e6e6e6">Tesla Model 3 -&gt; Driver: Yerlan, License: KZ-102345, Vehicles: 2</text>
+<text x="20" y="624" fill="#e6e6e6">Yamaha -&gt; Driver: Arman, License: KZ-205678, Vehicles: 1</text>
+<text x="20" y="646" fill="#e6e6e6">Volvo FH -&gt; No driver assigned</text>
+</g></svg>
